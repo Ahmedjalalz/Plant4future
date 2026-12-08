@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import {
   CO2_KG_PER_TREE_10YR,
-  COST_PER_TREE_USD,
+  COST_PER_TREE_PKR,
   PLANTING_ZONES,
   SponsorshipRequestPayload,
   TREE_PRESETS,
@@ -38,7 +38,7 @@ export function SponsorshipModule() {
   const [submittedPayload, setSubmittedPayload] =
     useState<SponsorshipRequestPayload | null>(null);
 
-  const estimatedCost = treeCount * COST_PER_TREE_USD;
+  const estimatedCost = treeCount * COST_PER_TREE_PKR;
   const projectedCo2Kg = treeCount * CO2_KG_PER_TREE_10YR;
   const formattedCo2 =
     projectedCo2Kg >= 1000
@@ -93,7 +93,7 @@ export function SponsorshipModule() {
     setIsSubmitting(true);
     const payload: SponsorshipRequestPayload = {
       treeCount,
-      estimatedContributionUsd: estimatedCost,
+      estimatedContributionPkr: estimatedCost,
       projectedTenYearCo2Kg: projectedCo2Kg,
       fullName: fullName.trim(),
       email: email.trim(),
@@ -153,7 +153,7 @@ export function SponsorshipModule() {
                   1. Select Tree Quantity
                 </h3>
                 <span className="rounded-md bg-[#ECFDF5] px-2.5 py-1 text-xs font-semibold text-[#15803D]">
-                  ${COST_PER_TREE_USD} / tree
+                  PKR {COST_PER_TREE_PKR.toLocaleString("en-US")} / tree
                 </span>
               </div>
 
@@ -244,7 +244,7 @@ export function SponsorshipModule() {
                     </div>
                   </div>
                   <div className="text-2xl font-extrabold tracking-tight text-[#0F172A] tabular-nums">
-                    ${estimatedCost.toLocaleString("en-US")}
+                    PKR {estimatedCost.toLocaleString("en-US")}
                   </div>
                 </div>
 
@@ -350,8 +350,8 @@ export function SponsorshipModule() {
                         Estimated Contribution
                       </dt>
                       <dd className="mt-0.5 font-bold text-[#15803D] tabular-nums">
-                        $
-                        {submittedPayload.estimatedContributionUsd.toLocaleString(
+                        PKR{" "}
+                        {submittedPayload.estimatedContributionPkr.toLocaleString(
                           "en-US"
                         )}
                       </dd>
@@ -392,7 +392,7 @@ export function SponsorshipModule() {
                     2. Sponsor &amp; Allocation Details
                   </h3>
                   <span className="text-xs font-medium text-[#475569]">
-                    {treeCount} {treeCount === 1 ? "Tree" : "Trees"} · $
+                    {treeCount} {treeCount === 1 ? "Tree" : "Trees"} · PKR{" "}
                     {estimatedCost.toLocaleString("en-US")}
                   </span>
                 </div>
@@ -477,7 +477,7 @@ export function SponsorshipModule() {
                         if (errors.phone)
                           setErrors((p) => ({ ...p, phone: undefined }));
                       }}
-                      placeholder="+1 (555) 234-5678"
+                      placeholder="+92 300 1234567"
                       className={`mt-1.5 min-h-[44px] w-full rounded-lg border bg-white px-3.5 text-sm text-[#0F172A] placeholder:text-[#94A3B8] focus:outline-none ${
                         errors.phone
                           ? "border-red-500 focus:border-red-600"
@@ -573,7 +573,7 @@ export function SponsorshipModule() {
                     ) : (
                       <span>
                         Request Sponsorship for {treeCount}{" "}
-                        {treeCount === 1 ? "Tree" : "Trees"} ($
+                        {treeCount === 1 ? "Tree" : "Trees"} (PKR{" "}
                         {estimatedCost.toLocaleString("en-US")})
                       </span>
                     )}

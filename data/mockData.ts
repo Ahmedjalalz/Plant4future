@@ -46,7 +46,7 @@ export interface FaqItem {
 
 export interface SponsorshipRequestPayload {
   treeCount: number;
-  estimatedContributionUsd: number;
+  estimatedContributionPkr: number;
   projectedTenYearCo2Kg: number;
   fullName: string;
   email: string;
@@ -57,7 +57,7 @@ export interface SponsorshipRequestPayload {
   submittedAt: string;
 }
 
-export const COST_PER_TREE_USD = 35;
+export const COST_PER_TREE_PKR = 1500; // Average cost in Pakistan: native sapling, planting, tree guard, and 24-month care
 export const CO2_KG_PER_TREE_10YR = 220; // ~22 kg/year * 10 years for mature urban canopy species
 
 export const HERO_IMPACT_METRICS: ImpactMetric[] = [

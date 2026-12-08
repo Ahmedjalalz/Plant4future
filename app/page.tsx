@@ -3,6 +3,7 @@ import { HeroSection } from "@/components/HeroSection";
 import { SponsorshipModule } from "@/components/SponsorshipModule";
 import { CityZonesSection } from "@/components/CityZonesSection";
 import { SponsorshipLedger } from "@/components/SponsorshipLedger";
+import { TeamSection } from "@/components/TeamSection";
 import { ProcessAndFaq } from "@/components/ProcessAndFaq";
 import { Footer } from "@/components/Footer";
 
@@ -16,6 +17,7 @@ export default function Home() {
         <CityZonesSection />
         <SponsorshipLedger />
         <ProcessAndFaq />
+        <TeamSection />
       </main>
       <Footer />
     </div>

@@ -142,10 +142,10 @@ export function HeroSection() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#475569] sm:text-lg">
-            CanopyCivic partners with residents and local businesses to plant
-            climate-resilient native trees across high-heat urban corridors.
-            Every sponsorship funds planting, 24-month arborist care, and
-            openly tracked survival data.
+            Plant4future.social partners with residents and local businesses to
+            plant climate-resilient native trees across high-heat urban
+            corridors. Every sponsorship funds planting, 24-month arborist care,
+            and openly tracked survival data.
           </p>
 
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">

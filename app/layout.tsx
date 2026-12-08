@@ -17,7 +17,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "CanopyCivic — Urban Reforestation & Community Tree Sponsorship",
+  title: "Plant4future.social — Plant Today For a Greener Tomorrow",
   description:
     "Track neighborhood canopy progress and sponsor native urban trees with transparent 2-year care and geo-tagged planting verification.",
 };

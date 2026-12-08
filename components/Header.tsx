@@ -1,12 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const NAV_LINKS = [
   { label: "Impact Data", href: "#impact" },
   { label: "City Zones", href: "#zones" },
   { label: "Recent Sponsors", href: "#sponsors" },
+  { label: "Our Team", href: "#team" },
   { label: "How It Works", href: "#how-it-works" },
 ];
 
@@ -16,43 +18,34 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-[#E2E8F0] bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        {/* Left: [Your Logo] Slot + Organization Name */}
+        {/* Left: Official Logo + Organization Name */}
         <a
           href="#"
           className="group flex items-center gap-3 focus:outline-none"
-          aria-label="CanopyCivic Home"
+          aria-label="Plant4future.social Home"
         >
-          <div className="flex h-9 items-center justify-center gap-1.5 rounded-lg border border-dashed border-[#CBD5E1] bg-[#F8FAFC] px-2.5 text-[11px] font-semibold tracking-tight text-[#475569] transition-colors group-hover:border-[#15803D]/50 group-hover:bg-[#ECFDF5] group-hover:text-[#15803D]">
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="text-[#15803D]"
-              aria-hidden="true"
-            >
-              <path d="M12 22v-9" />
-              <path d="M12 13c3.5 0 6-2.5 6-6 0-2.5-2-4.5-6-5-4 .5-6 2.5-6 5 0 3.5 2.5 6 6 6Z" />
-              <path d="M12 17c-2.5 0-4.5-1.2-5.5-3" />
-            </svg>
-            <span>[Your Logo]</span>
+          <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-[#E2E8F0] bg-white">
+            <Image
+              src="/images/logo.jpg"
+              alt="Plant4future.social logo"
+              fill
+              sizes="40px"
+              className="object-cover"
+              priority
+            />
           </div>
           <div className="flex flex-col">
             <span className="text-sm font-bold tracking-tight text-[#0F172A] sm:text-base">
-              CanopyCivic
+              Plant4future.social
             </span>
             <span className="hidden text-[11px] font-medium text-[#475569] sm:block">
-              Urban Reforestation Initiative
+              Plant Today For a Greener Tomorrow
             </span>
           </div>
         </a>
 
         {/* Center: Minimal Anchor Links */}
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
@@ -77,7 +70,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#E2E8F0] text-[#475569] transition-colors hover:bg-[#F8FAFC] hover:text-[#0F172A] md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#E2E8F0] text-[#475569] transition-colors hover:bg-[#F8FAFC] hover:text-[#0F172A] lg:hidden"
             aria-expanded={mobileMenuOpen}
             aria-label="Toggle navigation menu"
           >
@@ -92,7 +85,7 @@ export function Header() {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="border-t border-[#E2E8F0] bg-white px-4 py-4 md:hidden">
+        <div className="border-t border-[#E2E8F0] bg-white px-4 py-4 lg:hidden">
           <nav className="flex flex-col space-y-1" aria-label="Mobile Navigation">
             {NAV_LINKS.map((link) => (
               <a

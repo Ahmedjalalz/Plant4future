@@ -17,9 +17,24 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://plant4future.social"),
   title: "Plant4future.social — Lahore Urban Reforestation & Tree Sponsorship",
   description:
     "Grassroots tree-planting initiative in Lahore, Pakistan. Follow our pilot sites and sponsor native shade trees with 24-month care and GPS proof.",
+  openGraph: {
+    title: "Plant4future.social — Cooling Lahore, One Honest Tree at a Time",
+    description:
+      "Sponsor native shade trees in Lahore (PKR 1,500/tree) with 24-month care, protective guards, and GPS-verified planting proof.",
+    siteName: "Plant4future.social",
+    locale: "en_PK",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Plant4future.social — Lahore Urban Reforestation",
+    description:
+      "Sponsor native shade trees in Lahore (PKR 1,500/tree) with 24-month care and GPS-verified planting proof.",
+  },
 };
 
 export default function RootLayout({

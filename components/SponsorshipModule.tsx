@@ -47,7 +47,7 @@ export function SponsorshipModule() {
 
   const selectedZoneName =
     preferredZoneId === "wherever-needed"
-      ? "Wherever needed most (Arborist Priority)"
+      ? "Wherever needed most in Lahore (Team Priority)"
       : PLANTING_ZONES.find((z) => z.id === preferredZoneId)?.name ??
         preferredZoneId;
 
@@ -137,9 +137,9 @@ export function SponsorshipModule() {
             Calculate your canopy impact and reserve trees
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#475569]">
-            Select how many native trees you want to fund. No immediate card
-            charge is required—our coordinator will send your official
-            allocation and payment link.
+            Select how many native trees you want to fund in Lahore. No
+            immediate payment is collected here—our local coordinator will
+            share bank/transfer details once your planting slot is confirmed.
           </p>
         </div>
 
@@ -505,7 +505,7 @@ export function SponsorshipModule() {
                       className="mt-1.5 min-h-[44px] w-full rounded-lg border border-[#E2E8F0] bg-white px-3.5 text-sm text-[#0F172A] focus:border-[#15803D] focus:outline-none"
                     >
                       <option value="wherever-needed">
-                        Wherever needed most (Arborist Priority)
+                        Wherever needed most in Lahore (Team Priority)
                       </option>
                       {PLANTING_ZONES.map((zone) => (
                         <option key={zone.id} value={zone.id}>

@@ -139,14 +139,15 @@ export function CityZonesSection() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <span className="text-xs font-semibold tracking-wider text-[#15803D] uppercase">
-              Neighborhood Canopy Data
+              Lahore Canopy Data
             </span>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-              City planting zones &amp; canopy progress
+              Lahore pilot sites &amp; planting targets
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#475569]">
-              Every sector is prioritized using municipal heat-island mapping
-              and audited quarterly for sapling survival.
+              We are starting small across Lahore&apos;s high-heat corridors and
+              documenting every sapling honestly—no inflated numbers, just
+              verifiable local progress.
             </p>
           </div>
 

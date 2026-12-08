@@ -17,9 +17,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Plant4future.social — Plant Today For a Greener Tomorrow",
+  title: "Plant4future.social — Lahore Urban Reforestation & Tree Sponsorship",
   description:
-    "Track neighborhood canopy progress and sponsor native urban trees with transparent 2-year care and geo-tagged planting verification.",
+    "Grassroots tree-planting initiative in Lahore, Pakistan. Follow our pilot sites and sponsor native shade trees with 24-month care and GPS proof.",
 };
 
 export default function RootLayout({

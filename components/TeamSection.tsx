@@ -2,9 +2,9 @@ import Image from "next/image";
 import { CheckCircle2, MapPin, Users } from "lucide-react";
 
 const TEAM_HIGHLIGHTS = [
-  "Weekly neighborhood planting drives led by trained local coordinators",
-  "Direct collaboration with municipal arborists for native species placement",
-  "24-month post-planting watering, mulching, and survival audits",
+  "Grassroots weekend planting drives across Lahore neighborhoods",
+  "Focused on native Lahore shade trees (Neem, Amaltas, Sukhchain, Pilkan)",
+  "Direct 24-month tree guard, watering, and photo check-in accountability",
 ];
 
 export function TeamSection() {
@@ -40,7 +40,7 @@ export function TeamSection() {
                     className="h-3.5 w-3.5 text-[#15803D]"
                     aria-hidden="true"
                   />
-                  <span>Community Planting Drive</span>
+                  <span>Lahore Planting Crew</span>
                 </span>
               </div>
             </div>
@@ -55,9 +55,10 @@ export function TeamSection() {
               Grounded by local stewards and volunteers
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#475569]">
-              Plant4future.social is powered by neighbors, student volunteers,
-              and urban forestry advocates who show up every weekend with
-              shovels, saplings, and water trucks to cool our shared streets.
+              Plant4future.social is a small, dedicated crew of Lahore
+              residents and volunteers who started planting because our city
+              needs real shade—not empty pledges. We show up in person to plant,
+              guard, and water every sapling we log.
             </p>
 
             <ul className="mt-6 space-y-3">

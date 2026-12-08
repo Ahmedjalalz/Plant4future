@@ -28,9 +28,8 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#475569]">
-              A community-led urban reforestation initiative cooling
-              neighborhoods, restoring native biodiversity, and publishing open
-              canopy data.
+              A grassroots urban reforestation initiative in Lahore, Pakistan—
+              planting native shade trees with honest, transparent progress.
             </p>
           </div>
 
@@ -100,7 +99,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 text-[#15803D]" aria-hidden="true" />
-                <span>+1 (555) 234-8910 (Mon–Fri, 9am–5pm)</span>
+                <span>+92 300 1234567 (Lahore · Mon–Sat)</span>
               </li>
             </ul>
           </div>
@@ -111,7 +110,7 @@ export function Footer() {
             © 2026 Plant4future.social Urban Reforestation Initiative. All
             rights reserved.
           </p>
-          <p>All planting metrics audited quarterly with municipal forestry.</p>
+          <p>Lahore, Pakistan · Every sapling logged &amp; verified locally.</p>
         </div>
       </div>
     </footer>

@@ -8,7 +8,7 @@ import {
   CheckCircle2,
   Leaf,
   MapPin,
-  TrendingUp,
+  Sprout,
 } from "lucide-react";
 import { HERO_IMPACT_METRICS, ImpactMetric } from "@/data/mockData";
 
@@ -94,9 +94,9 @@ function MetricCell({ metric }: { metric: ImpactMetric }) {
 }
 
 const SNAPSHOT_ZONES = [
-  { name: "Meridian Avenue Corridor", pct: 100, tag: "Thriving" },
-  { name: "Northgate Commons Park", pct: 84, tag: "420 / 500" },
-  { name: "Oakridge Secondary Campus", pct: 77, tag: "185 / 240" },
+  { name: "Bhati Gate School Courtyard", pct: 100, tag: "8 / 8 · Done" },
+  { name: "Model Town Park Perimeter", pct: 36, tag: "18 / 50" },
+  { name: "Gulberg III Service Lane", pct: 35, tag: "14 / 40" },
 ];
 
 export function HeroSection() {
@@ -134,22 +134,22 @@ export function HeroSection() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#15803D] opacity-60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#15803D]" />
               </span>
-              <span>2026 Urban Canopy &amp; Heat-Relief Program</span>
+              <span>Lahore Pilot · Grassroots Urban Canopy</span>
             </div>
 
             <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-[#0F172A] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.06]">
-              Cooling our streets,{" "}
+              Cooling Lahore,{" "}
               <span className="text-[#15803D]">
-                one verified neighborhood tree
+                one honest neighborhood tree
               </span>{" "}
               at a time.
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-[#475569] sm:text-lg">
-              Plant4future.social partners with residents and local businesses
-              to plant climate-resilient native trees across high-heat urban
-              corridors. Every sponsorship funds planting, 24-month arborist
-              care, and openly tracked survival data.
+              Plant4future.social is just getting started in Lahore. We&apos;ve
+              planted our first 52 native trees across four local pilot
+              sites—and we publish every sapling, guard, and care update openly
+              with zero inflated numbers.
             </p>
 
             <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
@@ -168,7 +168,7 @@ export function HeroSection() {
                   className="h-4 w-4 text-[#475569]"
                   aria-hidden="true"
                 />
-                <span>Explore City Data</span>
+                <span>View Lahore Pilot Sites</span>
               </a>
             </div>
 
@@ -186,39 +186,39 @@ export function HeroSection() {
                   className="h-3.5 w-3.5 text-[#15803D]"
                   aria-hidden="true"
                 />
-                <span>24-month watering &amp; guard care</span>
+                <span>24-month guard &amp; watering care</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2
                   className="h-3.5 w-3.5 text-[#15803D]"
                   aria-hidden="true"
                 />
-                <span>GPS-tagged planting proof</span>
+                <span>GPS &amp; photo proof for every tree</span>
               </span>
             </div>
           </div>
 
-          {/* Right Column: Live Canopy Telemetry Card */}
+          {/* Right Column: Honest Early-Stage Lahore Pilot Card */}
           <div className="lg:col-span-5">
             <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-[0_8px_30px_rgba(15,23,42,0.06)]">
               {/* Card Header */}
               <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-4">
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2.5">
                   <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#ECFDF5] text-[#15803D]">
                     <Leaf className="h-4 w-4" aria-hidden="true" />
                   </div>
                   <div>
                     <div className="text-xs font-bold tracking-tight text-[#0F172A]">
-                      2026 City Canopy Goal
+                      Lahore Pilot Progress
                     </div>
                     <div className="text-[11px] text-[#475569]">
-                      14 Priority Heat Sectors
+                      Phase 1 · 250-Tree Goal
                     </div>
                   </div>
                 </div>
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#BBF7D0] bg-[#ECFDF5] px-2.5 py-0.5 text-[11px] font-semibold text-[#15803D]">
-                  <TrendingUp className="h-3 w-3" aria-hidden="true" />
-                  <span>+18% YoY</span>
+                  <Sprout className="h-3 w-3" aria-hidden="true" />
+                  <span>Early Stage</span>
                 </span>
               </div>
 
@@ -227,35 +227,35 @@ export function HeroSection() {
                 <div className="flex items-baseline justify-between">
                   <div>
                     <span className="text-2xl font-extrabold tracking-tight text-[#0F172A] tabular-nums">
-                      4,820
+                      52
                     </span>
                     <span className="ml-1.5 text-xs font-medium text-[#475569]">
-                      / 6,000 trees planted
+                      / 250 pilot trees planted
                     </span>
                   </div>
                   <span className="text-sm font-bold text-[#15803D] tabular-nums">
-                    80.3%
+                    20.8%
                   </span>
                 </div>
                 <div className="mt-2.5 h-2.5 w-full overflow-hidden rounded-full bg-[#F1F5F9]">
                   <div
                     className="h-full rounded-full bg-[#15803D]"
-                    style={{ width: "80.3%" }}
+                    style={{ width: "20.8%" }}
                   />
                 </div>
               </div>
 
-              {/* Minimal SVG Canopy Growth Curve */}
+              {/* Honest Drive-by-Drive Log Curve */}
               <div className="mt-5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3.5">
                 <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-[#475569]">
-                  <span>Cumulative Canopy Survival Curve</span>
-                  <span className="text-[#15803D]">94.2% Verified</span>
+                  <span>First 4 Planting Drives (Oct–Dec)</span>
+                  <span className="text-[#15803D]">52 Logged</span>
                 </div>
                 <svg
-                  viewBox="0 0 320 76"
-                  className="h-16 w-full overflow-visible"
+                  viewBox="0 0 320 72"
+                  className="h-14 w-full overflow-visible"
                   role="img"
-                  aria-label="Quarterly tree planting growth curve showing steady increase from Q1 to Q4"
+                  aria-label="Cumulative saplings planted across first four Lahore drives: 8, 22, 40, and 52"
                 >
                   <defs>
                     <linearGradient
@@ -268,7 +268,7 @@ export function HeroSection() {
                       <stop
                         offset="0%"
                         stopColor="#15803D"
-                        stopOpacity="0.18"
+                        stopOpacity="0.16"
                       />
                       <stop
                         offset="100%"
@@ -277,7 +277,6 @@ export function HeroSection() {
                       />
                     </linearGradient>
                   </defs>
-                  {/* Subtle horizontal guide lines */}
                   <line
                     x1="0"
                     y1="20"
@@ -289,30 +288,31 @@ export function HeroSection() {
                   />
                   <line
                     x1="0"
-                    y1="48"
+                    y1="46"
                     x2="320"
-                    y2="48"
+                    y2="46"
                     stroke="#E2E8F0"
                     strokeDasharray="3 3"
                     strokeWidth="1"
                   />
-                  {/* Area fill */}
                   <path
-                    d="M0 64 C 45 58, 75 52, 110 44 C 150 35, 185 32, 225 22 C 260 14, 290 10, 320 6 L 320 74 L 0 74 Z"
+                    d="M0 62 L 106 46 L 213 24 L 320 10 L 320 70 L 0 70 Z"
                     fill="url(#canopyFill)"
                   />
-                  {/* Main emerald curve */}
                   <path
-                    d="M0 64 C 45 58, 75 52, 110 44 C 150 35, 185 32, 225 22 C 260 14, 290 10, 320 6"
+                    d="M0 62 L 106 46 L 213 24 L 320 10"
                     fill="none"
                     stroke="#15803D"
                     strokeWidth="2.25"
                     strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
-                  {/* End data point */}
+                  <circle cx="0" cy="62" r="3" fill="#15803D" />
+                  <circle cx="106" cy="46" r="3" fill="#15803D" />
+                  <circle cx="213" cy="24" r="3" fill="#15803D" />
                   <circle
                     cx="320"
-                    cy="6"
+                    cy="10"
                     r="4"
                     fill="#15803D"
                     stroke="#FFFFFF"
@@ -320,11 +320,11 @@ export function HeroSection() {
                   />
                 </svg>
                 <div className="mt-1 flex justify-between text-[10px] font-medium text-[#64748B]">
-                  <span>Q1 · 1,150</span>
-                  <span>Q2 · 2,410</span>
-                  <span>Q3 · 3,690</span>
+                  <span>Drive 1 · 8</span>
+                  <span>Drive 2 · 22</span>
+                  <span>Drive 3 · 40</span>
                   <span className="font-semibold text-[#0F172A]">
-                    Q4 · 4,820
+                    Drive 4 · 52
                   </span>
                 </div>
               </div>
@@ -362,13 +362,13 @@ export function HeroSection() {
                     className="h-3.5 w-3.5 text-[#15803D]"
                     aria-hidden="true"
                   />
-                  <span>Next drive: Dec 19 · Sector 14</span>
+                  <span>Next Lahore drive: Dec 19 · Johar Town</span>
                 </span>
                 <a
                   href="#zones"
                   className="font-semibold text-[#15803D] hover:text-[#166534]"
                 >
-                  All 6 zones →
+                  All 6 sites →
                 </a>
               </div>
             </div>
